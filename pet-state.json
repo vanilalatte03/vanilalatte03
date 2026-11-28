@@ -113,15 +113,15 @@
       "lockedSpecies": "yoru",
       "stage": "adult",
       "bornAt": "2026-07-01T20:02:57.677Z",
-      "lastTickAt": "2026-11-28T07:11:07.687Z",
-      "fullness": 91,
-      "happiness": 97,
-      "stamina": 8,
+      "lastTickAt": "2026-11-28T19:46:27.783Z",
+      "fullness": 79,
+      "happiness": 93,
+      "stamina": 4,
       "mood": "sick",
       "note": {
         "code": "sick_exhausted",
         "days": 1,
-        "at": "2026-11-28T07:11:07.687Z"
+        "at": "2026-11-28T19:46:27.783Z"
       },
       "log": [
         {
