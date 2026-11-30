@@ -31,8 +31,8 @@ Content-Type: application/json
   "role": "Backend Developer",
   "interests": [
     "Backend Architecture",
-    "Data Consistency",
-    "Performance Optimization"
+   "AI Agents",
+    "AI-powered Applications"
   ],
   "motto": "Move fast, verify deeply, learn faster."
 }
