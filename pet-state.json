@@ -109,26 +109,21 @@
     "yoru": {
       "name": "Patch",
       "species": "yoru",
-      "isGhost": true,
+      "isGhost": false,
       "lockedSpecies": "yoru",
       "stage": "adult",
       "bornAt": "2026-07-01T20:02:57.677Z",
-      "lastTickAt": "2026-12-08T01:40:20.738Z",
-      "fullness": 0,
-      "happiness": 19,
+      "lastTickAt": "2026-12-08T17:56:55.712Z",
+      "fullness": 33,
+      "happiness": 38,
       "stamina": 0,
       "mood": "sick",
       "note": {
-        "code": "ghost_neglect",
-        "days": 8,
-        "at": "2026-12-08T01:40:20.738Z"
+        "code": "sick_exhausted",
+        "days": 0,
+        "at": "2026-12-08T17:56:55.712Z"
       },
       "log": [
-        {
-          "code": "sick_exhausted",
-          "days": 0,
-          "at": "2026-10-12T14:58:47.873Z"
-        },
         {
           "code": "ghost_neglect",
           "days": 4,
@@ -163,6 +158,11 @@
           "code": "ghost_neglect",
           "days": 4,
           "at": "2026-12-04T07:39:28.177Z"
+        },
+        {
+          "code": "sick_exhausted",
+          "days": 0,
+          "at": "2026-12-08T17:56:55.712Z"
         }
       ],
       "celebration": null,
@@ -176,7 +176,7 @@
       ],
       "ageDays": 159,
       "lastDayDate": "2026-12-08",
-      "lastDayCounted": 0,
+      "lastDayCounted": 4,
       "visitorInteractions": {
         "vanilalatte03": {
           "lastInteractionDate": "2026-08-15",
