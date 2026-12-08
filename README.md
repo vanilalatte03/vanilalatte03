@@ -2,10 +2,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:2563EB&height=150&section=header&text=JIHO%20%7C%20AI%20System%20Developer&fontSize=30&fontColor=ffffff&desc=Python%20%7C%20LLM%20Applications%20%7C%20Backend%20Systems&descAlignY=72&descSize=15)
 
-### 백엔드 경험을 바탕으로 AI를 실제 업무에 연결합니다
-
-Java·Spring 기반의 백엔드 개발 경험을 바탕으로,<br/>
-LLM을 활용한 서비스와 업무 자동화를 만들어갑니다.
+### AI-first로 실행하고, 깊이 이해하는 개발자를 지향합니다.
 
 <a href="https://vanilalatte.tistory.com/">
   <img src="https://img.shields.io/badge/Tistory-000000?style=for-the-badge&logo=tistory&logoColor=white" alt="Tistory"/>
