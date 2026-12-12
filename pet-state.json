@@ -113,15 +113,15 @@
       "lockedSpecies": "yoru",
       "stage": "adult",
       "bornAt": "2026-07-01T20:02:57.677Z",
-      "lastTickAt": "2026-12-11T09:01:44.669Z",
+      "lastTickAt": "2026-12-12T05:34:32.655Z",
       "fullness": 0,
-      "happiness": 23,
+      "happiness": 16,
       "stamina": 0,
       "mood": "sick",
       "note": {
         "code": "sick_exhausted",
-        "days": 1,
-        "at": "2026-12-11T09:01:44.669Z"
+        "days": 2,
+        "at": "2026-12-12T05:34:32.655Z"
       },
       "log": [
         {
@@ -174,8 +174,8 @@
         "evolution:teen",
         "evolution:adult"
       ],
-      "ageDays": 162,
-      "lastDayDate": "2026-12-11",
+      "ageDays": 163,
+      "lastDayDate": "2026-12-12",
       "lastDayCounted": 0,
       "visitorInteractions": {
         "vanilalatte03": {
