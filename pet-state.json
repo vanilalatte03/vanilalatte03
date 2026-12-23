@@ -113,15 +113,15 @@
       "lockedSpecies": "yoru",
       "stage": "adult",
       "bornAt": "2026-07-01T20:02:57.677Z",
-      "lastTickAt": "2026-12-22T22:52:27.297Z",
+      "lastTickAt": "2026-12-23T05:31:24.207Z",
       "fullness": 0,
       "happiness": 0,
       "stamina": 0,
       "mood": "sick",
       "note": {
         "code": "ghost_neglect",
-        "days": 12,
-        "at": "2026-12-22T22:52:27.297Z"
+        "days": 13,
+        "at": "2026-12-23T05:31:24.207Z"
       },
       "log": [
         {
@@ -175,7 +175,7 @@
         "evolution:adult"
       ],
       "ageDays": 174,
-      "lastDayDate": "2026-12-22",
+      "lastDayDate": "2026-12-23",
       "lastDayCounted": 0,
       "visitorInteractions": {
         "vanilalatte03": {
