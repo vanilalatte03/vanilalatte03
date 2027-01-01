@@ -113,7 +113,7 @@
       "lockedSpecies": "yoru",
       "stage": "adult",
       "bornAt": "2026-07-01T20:02:57.677Z",
-      "lastTickAt": "2027-01-01T06:06:15.076Z",
+      "lastTickAt": "2027-01-01T19:38:48.046Z",
       "fullness": 0,
       "happiness": 0,
       "stamina": 0,
@@ -121,7 +121,7 @@
       "note": {
         "code": "ghost_neglect",
         "days": 22,
-        "at": "2027-01-01T06:06:15.076Z"
+        "at": "2027-01-01T19:38:48.046Z"
       },
       "log": [
         {
